@@ -38,6 +38,8 @@ Texas grid siting data from Barrio Energy. Screening data only; tell the user to
 | permit_report | "Make me a permit report for this site" (Enterprise) | same as permit_plan |
 | crew_access | "How many construction workers live within an hour?" "Where would a crew stay?" (Enterprise) | address or lat/lng |
 | logistics_report | "Make me a logistics report for this site" (Enterprise) | address or lat/lng; origin; weight_tons; height_ft |
+| layer_clip | "Give me the parcels, flood, soils and streams inside this boundary as GeoJSON" (Enterprise) | boundary or parcel_ids; layers |
+| terrain_clip | "Slope map for this tract" "GHI raster for the site" (Enterprise) | boundary or parcel_ids; product terrain or ghi |
 | haul_compare | "Is it cheaper to rail, barge or truck this in?" "How do we get 300 tons of steel here from Beaumont?" (Enterprise) | address or lat/lng; origin (nearest_port or a town); weight_tons |
 | heavy_haul | "How do we haul a 200-ton transformer in from the port?" "Any bad bridges between Houston and this site?" (Enterprise) | address or lat/lng; origin (nearest_port, nearest_intermodal, nearest_transload or a town); weight_tons, height_ft, width_ft, length_ft |
 | water_screen | "Is there water here?" "How deep are the wells?" "Can I get 1 MGD for cooling?" "Who regulates groundwater here?" "What are the district rules?" | address or lat/lng, radius_mi (5, max 15), demand_mgd or demand_gpm |

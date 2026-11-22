@@ -24,6 +24,8 @@
         "logistics_screen",
         "crew_access",
         "logistics_report",
+        "layer_clip",
+        "terrain_clip",
         "haul_compare",
         "heavy_haul",
         "water_screen",
