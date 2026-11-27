@@ -28,6 +28,7 @@
         "terrain_clip",
         "haul_compare",
         "heavy_haul",
+        "aggregate_screen",
         "water_screen",
         "water_well_plan",
         "water_report",
