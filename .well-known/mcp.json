@@ -29,6 +29,7 @@
         "haul_compare",
         "heavy_haul",
         "aggregate_screen",
+        "owner_search",
         "water_screen",
         "water_well_plan",
         "water_report",
