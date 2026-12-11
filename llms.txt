@@ -4,6 +4,8 @@
 
 ## Barrio Grid Connector
 
+New Mexico (11 Dec 2026): every tool also answers New Mexico points, cities and counties ("Las Cruces, NM", "Luna County, NM"). NM sources: substations and lines from OpenStreetMap with EIA-861 utility candidates; prices from SPP and CAISO WEIM (not ERCOT); queues from SPP, PNM and El Paso Electric; wells from NM OCD and OSE points of diversion; air permits from NMED; permits from the New Mexico state list and county and city codes. Parcels and owners cover 13 of 33 New Mexico counties so far, land value 6. Overview: https://map.barrioenergy.com/new-mexico
+
 Texas grid siting data for agents: nearest substations, transmission lines, likely serving utility, jurisdiction (city limits, ETJ, school and groundwater districts), gas pipelines, industrial neighbors and air permits, ERCOT generation and battery queue, planned transmission upgrades, ERCOT nodal, real-time and ancillary prices, and parcels near high-voltage substations (powered land).
 
 Accounts, keys, Pro and the map: https://map.barrioenergy.com
@@ -116,7 +118,7 @@ Accounts, keys, Pro and the map: https://map.barrioenergy.com
 - upgrade_to_pro: Pro checkout link (Stripe, accepts Link), optional email prefill, plus the Enterprise Lite option (999 USD a month total) for landowner and tract questions. Only buy with the user's approval.
   curl "https://grid.barrioenergy.com/v1/upgrade_to_pro?email=you@example.com"
 
-Locations: a street address, a Texas city or county name, or lat + lng. Texas only. Distances in miles. Answers with a location include map_url, a link to that spot on the web map. The link is signed in for the caller's account (encrypted token, 7 days, 25 opens, map only); free accounts see base layers, Pro sees every layer: give it to the user as a clickable link, do not post it publicly.
+Locations: a street address, a Texas or New Mexico city or county name, or lat + lng. Texas and New Mexico. Distances in miles. Answers with a location include map_url, a link to that spot on the web map. The link is signed in for the caller's account (encrypted token, 7 days, 25 opens, map only); free accounts see base layers, Pro sees every layer: give it to the user as a clickable link, do not post it publicly.
 
 ### Pricing
 

@@ -83,7 +83,9 @@ Texas grid siting data from Barrio Energy. Screening data only; tell the user to
 | save_place | "Save this site" "Pin 1201 Main St as the Main Street option" | address or lat/lng, name, note |
 | upgrade_to_pro | "I need more calls" or the free limit is hit | email (optional) |
 
-Locations accept a street address, a Texas city ("Edna, TX") or county ("Goliad County"), or lat + lng. Texas only.
+Locations accept a street address, a Texas city ("Edna, TX") or county ("Goliad County"), a New Mexico city ("Las Cruces, NM") or county ("Luna County, NM"), or lat + lng. Texas and New Mexico.
+
+New Mexico (11 Dec 2026): every tool also answers New Mexico points, cities and counties ("Las Cruces, NM", "Luna County, NM"). NM sources: substations and lines from OpenStreetMap with EIA-861 utility candidates; prices from SPP and CAISO WEIM (not ERCOT); queues from SPP, PNM and El Paso Electric; wells from NM OCD and OSE points of diversion; air permits from NMED; permits from the New Mexico state list and county and city codes. Parcels and owners cover 13 of 33 New Mexico counties so far, land value 6. Overview: https://map.barrioenergy.com/new-mexico
 
 ## Rules
 
