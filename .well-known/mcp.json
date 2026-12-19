@@ -29,6 +29,8 @@
         "haul_compare",
         "heavy_haul",
         "aggregate_screen",
+        "build_tracker",
+        "materials_gap",
         "owner_search",
         "sec_comps",
         "water_screen",
