@@ -33,6 +33,8 @@
         "materials_gap",
         "owner_search",
         "sec_comps",
+        "wind_turbines",
+        "shadow_flicker",
         "water_screen",
         "water_well_plan",
         "water_report",

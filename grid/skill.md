@@ -47,6 +47,8 @@ Texas grid siting data from Barrio Energy. Screening data only; tell the user to
 | sec_comps | "What should I pay for a 60,000 sq ft warehouse here?" "What do ranches go for in this county?" "SEC comps near me" (Enterprise; free and Pro get counts) | county and state, or address or lat/lng with radius_mi; type; land_class; price_check with building_sqft, acres, appraised_value_usd |
 | build_tracker | "What is being built near Abilene?" "Big projects coming to this county" "Construction pipeline" (Pro; free gets counts) | address or lat/lng with radius_mi, or county; sector; status; min_capex_usd; min_mw; sort |
 | materials_gap | "Where should a cement plant go?" "Where is concrete far away?" "Site for a batch plant" (Enterprise) | mode top (limit, min_spacing_mi, material) or mode point with address, lat/lng or county |
+| wind_turbines | "Any wind turbines near this tract?" "How tall are the turbines next door?" | address or lat/lng; radius_mi |
+| shadow_flicker | "Will the turbines next door hurt my solar?" "How many hours of flicker at this house?" "Is this layout under 30 hours?" (Enterprise) | address or lat/lng with parcel_at, or boundary or parcel_ids; proposed_turbines; pv_mount |
 | water_screen | "Is there water here?" "How deep are the wells?" "Can I get 1 MGD for cooling?" "Who regulates groundwater here?" "What are the district rules?" | address or lat/lng, radius_mi (5, max 15), demand_mgd or demand_gpm |
 | water_report | "Make me a water report for this site" | address or lat/lng, radius_mi, demand_mgd, acres |
 | water_cross_section | "Show me a geologic cross section through here" | from/to lat/lng, or address or lat/lng with bearing_deg and length_mi |
